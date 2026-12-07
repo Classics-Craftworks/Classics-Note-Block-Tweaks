@@ -4,7 +4,7 @@ Updates Note Blocks to better match new Jukebox textures, and backports them to 
 
 > [!WARNING]
 > Classic's Note Block Tweaks has been merged into [Classic's Tweaks](https://modrinth.com/resourcepack/classics-tweaks) - an all-in-one pack with toggleable options.
-> This standalone pack will continue to receive updates throughout the 26.4 development cycle, but will be archived after the v1.0.0 release.
+> This standalone pack will no longer be receiving any updates.
 
 ## Downloads
 
@@ -30,7 +30,7 @@ As the 26.4 game drop is still in development, Mojang may update the Note Block 
 
 | Minecraft Version | Pack Version |
 | :--: | :--: |
-| 1.21.9 - 26.4-rc-1 | [v1.0.0-beta.4](https://modrinth.com/resourcepack/classics-note-block-tweaks/version/v1.0.0-beta.4) |
+| 1.21.9 - 26.4 | [v1.0.0](https://modrinth.com/resourcepack/classics-note-block-tweaks/version/v1.0.0) |
 
 Older versions and snapshots can be found [on Modrinth](https://modrinth.com/datapack/classics-note-block-tweaks/versions) or [here on GitHub](https://github.com/Classics-Craftworks/Classics-Note-Block-Tweaks/wiki/Versions).
 

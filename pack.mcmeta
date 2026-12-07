@@ -2,7 +2,7 @@
 	"pack": {
 		"min_format": 69,
 		"max_format": 100.0,
-		"description": "§cClassic's Note Block Tweaks\n§7v1.0.0-b4 §8/ §f1.21.9-26.4rc1"
+		"description": "§cClassic's Note Block Tweaks\n§7v1.0.0 §8/ §f1.21.9-26.4"
     },
     "overlays": {
         "entries": [
